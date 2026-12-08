@@ -1,0 +1,17 @@
+{
+  "todos": [
+    {
+      "id": "-FVhkDLLrnA",
+      "title": "learn react",
+      "status": false,
+      "edit": false
+    },
+    {
+      "id": "pvjPdSoIo5Q",
+      "title": "cook beans",
+      "status": false,
+      "edit": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

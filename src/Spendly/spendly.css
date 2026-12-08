@@ -1,0 +1,325 @@
+.spendlyBody {
+    /* border: 2px red solid; */
+    height: auto;
+    width: 1500px;
+    display: flex;
+    background-color: #FFFCFA;
+}
+
+.spendly_View {
+    /* border: 2px black solid; */
+    height: 650px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    padding: 12px 8px;
+}
+
+.s_img {
+    /* border: 2px black solid; */
+    height: 30px;
+    width: 30px;
+    background-color: green;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+.spendly_Text {
+    /* border: 2px black solid; */
+    height: 30px;
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+.spendly_Header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 2px;
+}
+
+.spendly_List {
+    /* border: 2px black solid; */
+    height: auto;
+    width: 150px;
+    display: flex;
+    /* align-items: center; 
+    justify-content: center; */
+    border-radius: 5px;
+    /* font-size: 20px; */
+    margin: 2px;
+    flex-direction: column;
+}
+
+.spendly_Btn {
+    /* border: 2px black solid; */
+    height: 36px;
+    width: 150px;
+    /* display: flex; */
+    border-radius: 10px;
+    font-size: 15px;
+    margin: 2px;
+    /* flex-direction: column; */
+    text-align: left;
+    padding-left: 12px;
+    background: transparent;
+    color: #333;
+    cursor: pointer;
+}
+
+.user_Info {
+    border: 1px solid #E8E4DF;
+    height: auto;
+    width: 150px;
+    display: flex;
+    border-radius: 12px;
+    /* font-size: 20px; */
+    margin: 2px;
+    flex-direction: column;
+    /* text-align: left; */
+    margin-top: auto;
+    margin-bottom: 8px;
+    background-color: white;
+
+}
+
+.AO_img {
+    border: 2px black solid;
+    height: 30px;
+    width: 30px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    font-size: 20px;
+}
+
+.user_Name {
+    /* border: 2px black solid; */
+    height: 30px;
+    width: 150px;
+    display: flex;
+    /* align-items: center;  */
+    /* justify-content: center; */
+    border-radius: 5px;
+    font-size: 20px;
+    /* margin-left: 5px; */
+    flex-direction: column;
+}
+
+.user_Role {
+    /* border: 2px black solid; */
+    height: auto;
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    font-size: 20px;
+    margin: 2px;
+    flex-direction: column;
+}
+
+.overView_Body {
+    /* border: 2px green solid; */
+    height: auto;
+    width: 1000px;
+    background-color: #FAF6F1;
+}
+
+.date {
+    /* border: 2px black, solid; */
+    height: auto;
+    width: auto;
+    margin: 10px;
+}
+
+.overView_expenses {
+    /* border: 2px black, solid; */
+    height: auto;
+    width: auto;
+    /* margin: 20px; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.overView {
+    /* border: 2px black, solid; */
+    height: auto;
+    width: 150px;
+    margin: 10px;
+    font-size: 30px;
+    font-style: bold;
+}
+
+.addExpsBtn {
+    /* border: 2px black, solid; */
+    height: auto;
+    width: 150px;
+    margin: 10px;
+    /* font-size: 30px;
+    font-style: bold; */
+    background-color: green;
+    color: white;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    /* border: 2px black, solid; */
+    height: auto;
+    width: 300px;
+    margin: 10px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 8px 4px;
+}
+
+.card_content {
+    /* border: 2px black, solid; */
+    height: 35px;
+    width: auto;
+    margin: 5px;
+    /* border-radius: 15px; */
+    color: gray;
+}
+
+.progress-bar-fill {
+    background-color: green;
+    height: 8px;
+    border-radius: 4px;
+}
+
+.expenses_card {
+    /* border: 2px black, solid; */
+    height: auto;
+    width: auto;
+    margin: 10px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.search_input {
+    border: 1px solid #E8E4DF;
+    height: 36px;
+    width: 550px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: #FFFCFA;
+}
+
+.category_card {
+    border: 1px solid #E8E4DF;
+    height: 150px;
+    width: 300px;
+    margin: 10px;
+    border-radius: 16px;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.categoryContainer {
+    /* border: 1px solid black; */
+    width: auto;
+    height: auto;
+    /* border-radius: 10px;
+  margin: 5px; */
+}
+
+.categoryBtn {
+    border: 1px solid #E8E4DF;
+    width: auto;
+    height: auto;
+    border-radius: 20px;
+    margin: 4px;
+
+}
+
+.exp_ItemDetail {
+    /* border: 1px solid black; */
+    width: auto;
+    height: auto;
+    /* border-radius: 5px; */
+    /* border-radius: 10px; */
+    margin: 5px;
+}
+
+.exp_ItemProfile {
+    /* border: 1px solid black; */
+    width: auto;
+    height: auto;
+
+}
+
+.header {
+    /* border: 2px black, solid; */
+    height: auto;
+    width: auto;
+    margin: 5px;
+    font-size: 30px;
+    font-style: bold;
+}
+
+.textBox {
+    /* border: 2px black, solid; */
+    height: auto;
+    width: auto;
+    margin: 5px;
+
+}
+
+.addExpensesBody {
+    /* border: 2px black, solid; */
+    height: auto;
+    width: auto;
+    margin: 5px;
+    display: flex;
+    justify-content: right;
+    justify-self: right;
+}
+
+.addExpenses {
+    /* border: 2px black, solid; */
+    height: 300px;
+    width: 300px;
+    margin: 5px;
+
+}
+
+.categoryProgress {
+    width: 100%;
+    height: 8px;
+    background-color: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 8px 0;
+}
+
+.categoryProgressFill {
+    height: 100%;
+    background-color: #6b3fa0;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.progress-bar-fill {
+    width: 100%;
+    height: 8px;
+    background-color: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+}
